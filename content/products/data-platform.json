@@ -1,0 +1,41 @@
+{
+  "slug": "data-platform",
+  "name": { "zh": "智能数据平台", "en": "Smart Data Platform" },
+  "tagline": { "zh": "企业级数据治理与分析一体化解决方案", "en": "Integrated enterprise data governance and analytics" },
+  "description": {
+    "zh": "智能数据平台是面向大中型企业的新一代数据基础设施，集数据接入、治理、分析、可视化于一体，帮助企业打通数据孤岛，实现数据驱动决策。",
+    "en": "Smart Data Platform is a next-generation data infrastructure for medium and large enterprises, integrating data ingestion, governance, analytics, and visualization to break data silos and enable data-driven decisions."
+  },
+  "tags": ["数据分析", "AI", "SaaS"],
+  "coverImage": "/images/products/data-platform.jpg",
+  "featured": true,
+  "features": [
+    {
+      "icon": "database",
+      "title": { "zh": "多源数据接入", "en": "Multi-source Data Ingestion" },
+      "description": { "zh": "支持 100+ 数据源连接器，一键接入数据库、API、文件系统", "en": "100+ connectors for databases, APIs, and file systems" }
+    },
+    {
+      "icon": "shield",
+      "title": { "zh": "数据质量治理", "en": "Data Quality Governance" },
+      "description": { "zh": "自动化数据质量检测、清洗与标准化，确保数据可信度", "en": "Automated data quality detection, cleaning, and standardization" }
+    },
+    {
+      "icon": "chart",
+      "title": { "zh": "智能分析报表", "en": "Smart Analytics Reports" },
+      "description": { "zh": "拖拽式报表构建，AI 辅助分析洞察，支持实时数据看板", "en": "Drag-and-drop report builder with AI-assisted insights and real-time dashboards" }
+    },
+    {
+      "icon": "lock",
+      "title": { "zh": "权限精细管控", "en": "Fine-grained Access Control" },
+      "description": { "zh": "行列级数据权限，满足企业安全合规要求", "en": "Row and column level permissions to meet enterprise security compliance" }
+    }
+  ],
+  "specs": [
+    { "label": { "zh": "部署方式", "en": "Deployment" }, "value": "SaaS / 私有化部署" },
+    { "label": { "zh": "数据规模", "en": "Data Scale" }, "value": "支持 PB 级" },
+    { "label": { "zh": "并发用户", "en": "Concurrent Users" }, "value": "10,000+" },
+    { "label": { "zh": "SLA", "en": "SLA" }, "value": "99.9%" }
+  ],
+  "relatedProducts": ["ai-assistant", "cloud-security"]
+}

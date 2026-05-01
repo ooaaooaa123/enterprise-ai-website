@@ -1,0 +1,41 @@
+{
+  "slug": "ai-assistant",
+  "name": { "zh": "AI 智能助手", "en": "AI Assistant" },
+  "tagline": { "zh": "基于大模型的企业级智能问答与自动化平台", "en": "LLM-powered enterprise Q&A and automation platform" },
+  "description": {
+    "zh": "AI 智能助手基于主流大语言模型，结合企业私有知识库，提供精准的智能问答、文档生成与工作流自动化能力，大幅提升员工工作效率。",
+    "en": "AI Assistant leverages leading large language models combined with your private knowledge base to deliver accurate Q&A, document generation, and workflow automation, dramatically boosting employee productivity."
+  },
+  "tags": ["AI", "LLM", "自动化"],
+  "coverImage": "/images/products/ai-assistant.jpg",
+  "featured": true,
+  "features": [
+    {
+      "icon": "brain",
+      "title": { "zh": "私有知识库", "en": "Private Knowledge Base" },
+      "description": { "zh": "接入企业内部文档，基于 RAG 技术实现精准知识检索与问答", "en": "Connect internal documents with RAG-based precise knowledge retrieval and Q&A" }
+    },
+    {
+      "icon": "zap",
+      "title": { "zh": "工作流自动化", "en": "Workflow Automation" },
+      "description": { "zh": "可视化编排 AI 工作流，自动完成重复性任务", "en": "Visually orchestrate AI workflows to automate repetitive tasks" }
+    },
+    {
+      "icon": "message",
+      "title": { "zh": "多渠道接入", "en": "Multi-channel Integration" },
+      "description": { "zh": "支持 Web、企业微信、钉钉等多平台无缝接入", "en": "Seamless integration with Web, WeCom, DingTalk, and more" }
+    },
+    {
+      "icon": "eye",
+      "title": { "zh": "使用分析", "en": "Usage Analytics" },
+      "description": { "zh": "实时追踪 AI 使用数据，持续优化知识库与答案质量", "en": "Real-time tracking of AI usage to continuously improve knowledge base and answer quality" }
+    }
+  ],
+  "specs": [
+    { "label": { "zh": "支持模型", "en": "Supported Models" }, "value": "GPT-4o, Claude 3.5, 文心一言" },
+    { "label": { "zh": "知识库大小", "en": "Knowledge Base" }, "value": "不限" },
+    { "label": { "zh": "响应时间", "en": "Response Time" }, "value": "< 3s" },
+    { "label": { "zh": "语言支持", "en": "Languages" }, "value": "中文, English" }
+  ],
+  "relatedProducts": ["data-platform"]
+}

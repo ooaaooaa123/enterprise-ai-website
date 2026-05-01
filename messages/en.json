@@ -1,0 +1,154 @@
+{
+  "common": {
+    "learnMore": "Learn More",
+    "contactUs": "Contact Us",
+    "viewAll": "View All",
+    "backToList": "Back to List",
+    "readMore": "Read More",
+    "getQuote": "Get a Quote",
+    "bookDemo": "Book a Demo"
+  },
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "solutions": "Solutions",
+    "blog": "Blog",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "home": {
+    "meta": {
+      "title": "TechCo - Your Enterprise Digital Transformation Partner",
+      "description": "TechCo provides Smart Data Platform, AI Assistant, Cloud Security, and more to help 500+ enterprises digitally transform."
+    },
+    "hero": {
+      "title": "Unlock the Power of Your Enterprise Data",
+      "subtitle": "Smart Data Platform · AI Assistant · Cloud Security — one step ahead in the digital era",
+      "primaryCta": "Explore Products",
+      "secondaryCta": "Contact Us"
+    },
+    "features": {
+      "title": "Why Choose TechCo",
+      "items": [
+        { "title": "Technology Leadership", "description": "Continuous R&D investment, 50+ patents, always at the industry frontier" },
+        { "title": "Deep Industry Expertise", "description": "Specialized in manufacturing, finance, and retail with tailored solutions" },
+        { "title": "Security & Reliability", "description": "ISO 27001 certified, MLPS 2.0 Level 3, your data is safe" },
+        { "title": "Fast Deployment", "description": "Standardized implementation methodology, average 8-week project delivery" }
+      ]
+    },
+    "products": {
+      "title": "Core Products"
+    },
+    "solutions": {
+      "title": "Industry Solutions"
+    },
+    "stats": {
+      "title": "Numbers Speak for Themselves"
+    },
+    "blog": {
+      "title": "Latest Insights"
+    },
+    "cta": {
+      "title": "Ready to Start Your Digital Transformation?",
+      "subtitle": "Contact our solution consultants for a tailored proposal",
+      "button": "Get in Touch"
+    }
+  },
+  "products": {
+    "meta": {
+      "title": "Products",
+      "description": "TechCo offers Smart Data Platform, AI Assistant, Cloud Security Guard, and more enterprise products."
+    },
+    "title": "Products",
+    "subtitle": "Enterprise-grade digital products designed for real-world scenarios",
+    "filterAll": "All",
+    "features": "Key Features",
+    "specs": "Technical Specs",
+    "relatedProducts": "Related Products"
+  },
+  "solutions": {
+    "meta": {
+      "title": "Solutions",
+      "description": "TechCo provides tailored digital solutions for manufacturing, finance, retail, and more industries."
+    },
+    "title": "Industry Solutions",
+    "subtitle": "Deep industry expertise, deployable digital solutions",
+    "relatedProducts": "Recommended Products"
+  },
+  "blog": {
+    "meta": {
+      "title": "Blog",
+      "description": "TechCo Blog: industry insights, tech sharing, and product updates."
+    },
+    "title": "Blog",
+    "subtitle": "Industry Insights · Tech Sharing · Product Updates",
+    "readingTime": "{minutes} min read",
+    "publishedAt": "Published on",
+    "categories": {
+      "all": "All",
+      "tech": "Tech",
+      "industry": "Industry",
+      "product": "Product"
+    },
+    "featured": "Featured",
+    "relatedPosts": "Related Posts"
+  },
+  "about": {
+    "meta": {
+      "title": "About Us",
+      "description": "TechCo was founded in 2018 and is a professional technology service provider in enterprise digital transformation."
+    },
+    "title": "About Us",
+    "mission": "Mission",
+    "vision": "Vision",
+    "milestones": "Our Journey",
+    "team": "Core Team",
+    "founded": "Founded in"
+  },
+  "contact": {
+    "meta": {
+      "title": "Contact Us",
+      "description": "Contact TechCo for a tailored enterprise digital solution consultation."
+    },
+    "title": "Contact Us",
+    "subtitle": "Fill in the form below and our consultant will reach out within 1 business day",
+    "info": {
+      "address": "Zhangjiang Hi-Tech Park, Pudong, Shanghai",
+      "phone": "400-689-7231",
+      "email": "hello@techco.com",
+      "hours": "Monday–Friday 9:00 AM – 6:00 PM"
+    },
+    "form": {
+      "name": "Name",
+      "namePlaceholder": "Enter your name",
+      "company": "Company",
+      "companyPlaceholder": "Enter your company name",
+      "email": "Email",
+      "emailPlaceholder": "Enter your email",
+      "phone": "Phone (optional)",
+      "phonePlaceholder": "Enter your phone number",
+      "message": "Message",
+      "messagePlaceholder": "Briefly describe your needs...",
+      "submit": "Submit",
+      "submitting": "Submitting...",
+      "success": "Submitted! We'll reach out within 1 business day.",
+      "error": "Submission failed. Please try again or email us at hello@techco.com"
+    }
+  },
+  "footer": {
+    "description": "Helping enterprises unlock data potential and accelerate digital transformation.",
+    "sections": {
+      "products": "Products",
+      "solutions": "Solutions",
+      "company": "Company",
+      "contact": "Contact"
+    },
+    "copyright": "© {year} TechCo. All rights reserved.",
+    "icp": ""
+  },
+  "notFound": {
+    "title": "Page Not Found",
+    "description": "The page you're looking for doesn't exist or has been moved.",
+    "backHome": "Back to Home"
+  }
+}

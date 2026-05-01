@@ -1,0 +1,41 @@
+{
+  "slug": "cloud-security",
+  "name": { "zh": "云安全管家", "en": "Cloud Security Guard" },
+  "tagline": { "zh": "全栈云端安全防护，让企业数据高枕无忧", "en": "Full-stack cloud security to protect your enterprise data" },
+  "description": {
+    "zh": "云安全管家提供覆盖网络、数据、身份、应用的全方位云端安全防护，内置合规检查引擎，帮助企业轻松应对 ISO 27001、等保 2.0 等安全认证。",
+    "en": "Cloud Security Guard provides comprehensive cloud security covering network, data, identity, and applications with built-in compliance engines for ISO 27001, MLPS 2.0, and more."
+  },
+  "tags": ["安全", "云计算", "合规"],
+  "coverImage": "/images/products/cloud-security.jpg",
+  "featured": false,
+  "features": [
+    {
+      "icon": "shield",
+      "title": { "zh": "威胁实时检测", "en": "Real-time Threat Detection" },
+      "description": { "zh": "AI 驱动的异常行为检测，毫秒级威胁响应", "en": "AI-driven anomaly detection with millisecond threat response" }
+    },
+    {
+      "icon": "check",
+      "title": { "zh": "合规自动检查", "en": "Automated Compliance Check" },
+      "description": { "zh": "内置等保 2.0、ISO 27001 合规规则，自动生成合规报告", "en": "Built-in compliance rules for MLPS 2.0 and ISO 27001 with automated report generation" }
+    },
+    {
+      "icon": "key",
+      "title": { "zh": "身份统一管理", "en": "Unified Identity Management" },
+      "description": { "zh": "SSO、MFA、零信任架构，统一管理企业身份与访问权限", "en": "SSO, MFA, and zero-trust architecture for unified enterprise identity management" }
+    },
+    {
+      "icon": "activity",
+      "title": { "zh": "安全审计日志", "en": "Security Audit Logs" },
+      "description": { "zh": "全量操作审计，支持 SIEM 集成，满足合规留存要求", "en": "Full audit trail with SIEM integration meeting compliance retention requirements" }
+    }
+  ],
+  "specs": [
+    { "label": { "zh": "防护层级", "en": "Protection Layers" }, "value": "网络 / 数据 / 身份 / 应用" },
+    { "label": { "zh": "合规认证", "en": "Compliance" }, "value": "等保 2.0 / ISO 27001 / SOC 2" },
+    { "label": { "zh": "告警响应", "en": "Alert Response" }, "value": "< 100ms" },
+    { "label": { "zh": "日志留存", "en": "Log Retention" }, "value": "180 天" }
+  ],
+  "relatedProducts": ["data-platform", "ai-assistant"]
+}

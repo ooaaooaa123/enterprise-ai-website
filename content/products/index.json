@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "data-platform",
+    "name": { "zh": "智能数据平台", "en": "Smart Data Platform" },
+    "tagline": { "zh": "企业级数据治理与分析一体化解决方案", "en": "Integrated enterprise data governance and analytics" },
+    "tags": ["数据分析", "AI", "SaaS"],
+    "coverImage": "/images/products/data-platform.jpg",
+    "featured": true
+  },
+  {
+    "slug": "ai-assistant",
+    "name": { "zh": "AI 智能助手", "en": "AI Assistant" },
+    "tagline": { "zh": "基于大模型的企业级智能问答与自动化平台", "en": "LLM-powered enterprise Q&A and automation platform" },
+    "tags": ["AI", "LLM", "自动化"],
+    "coverImage": "/images/products/ai-assistant.jpg",
+    "featured": true
+  },
+  {
+    "slug": "cloud-security",
+    "name": { "zh": "云安全管家", "en": "Cloud Security Guard" },
+    "tagline": { "zh": "全栈云端安全防护，让企业数据高枕无忧", "en": "Full-stack cloud security to protect your enterprise data" },
+    "tags": ["安全", "云计算", "合规"],
+    "coverImage": "/images/products/cloud-security.jpg",
+    "featured": false
+  }
+]

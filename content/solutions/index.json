@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "manufacturing",
+    "title": { "zh": "制造业数字化", "en": "Manufacturing Digitization" },
+    "description": { "zh": "帮助制造企业打通生产数据链路，实现智能化生产管理与质量追溯", "en": "Help manufacturers connect production data pipelines for intelligent production management and quality traceability" },
+    "industry": "manufacturing",
+    "coverImage": "/images/solutions/manufacturing.jpg",
+    "relatedProducts": ["data-platform", "cloud-security"]
+  },
+  {
+    "slug": "finance",
+    "title": { "zh": "金融科技解决方案", "en": "FinTech Solutions" },
+    "description": { "zh": "为金融机构提供合规、安全、高性能的数字化基础设施，加速金融产品创新", "en": "Compliant, secure, high-performance digital infrastructure for financial institutions to accelerate product innovation" },
+    "industry": "finance",
+    "coverImage": "/images/solutions/finance.jpg",
+    "relatedProducts": ["cloud-security", "data-platform"]
+  },
+  {
+    "slug": "retail",
+    "title": { "zh": "零售业智能升级", "en": "Retail Intelligence" },
+    "description": { "zh": "通过数据驱动的客户洞察与库存优化，帮助零售企业提升运营效率与用户体验", "en": "Data-driven customer insights and inventory optimization to boost retail operational efficiency and UX" },
+    "industry": "retail",
+    "coverImage": "/images/solutions/retail.jpg",
+    "relatedProducts": ["data-platform", "ai-assistant"]
+  }
+]

@@ -1,0 +1,73 @@
+---
+slug: nextjs-server-components-guide
+title:
+  zh: Next.js Server Components 完全指南
+  en: Complete Guide to Next.js Server Components
+description:
+  zh: 深入理解 Server Components 的工作原理、与 Client Components 的边界划分，以及在企业项目中的最佳实践
+  en: Deep dive into how Server Components work, how to draw the line with Client Components, and best practices for enterprise projects
+coverImage: /images/blog/server-components.jpg
+publishedAt: "2024-03-15"
+category: tech
+tags:
+  - Next.js
+  - React
+  - Server Components
+author: 张明
+featured: true
+---
+
+React Server Components（RSC）是 React 19 引入的核心特性，Next.js 15 的 App Router 将其作为默认渲染模式。理解 RSC 的工作原理，是构建高性能现代 Web 应用的基础。
+
+## 什么是 Server Components？
+
+Server Components 在服务端执行，生成的 HTML 直接发送给客户端，**不包含在客户端 JavaScript bundle 中**。
+
+这意味着：
+- 可以直接访问数据库、文件系统等服务端资源
+- 不增加客户端 JS 体积
+- 没有 hydration 成本
+
+## 与 Client Components 的关键区别
+
+| 特性 | Server Component | Client Component |
+|------|-----------------|-----------------|
+| 执行环境 | 服务端 | 客户端 |
+| 访问浏览器 API | ❌ | ✅ |
+| 使用 Hooks | ❌ | ✅ |
+| 直接读数据库 | ✅ | ❌ |
+| 在 bundle 中 | ❌ | ✅ |
+
+## 最佳实践
+
+### 1. 默认使用 Server Component
+
+在 App Router 中，所有组件默认是 Server Component。只在必须使用浏览器 API 或 React Hooks 时才添加 `'use client'`。
+
+### 2. 尽量下移 'use client' 边界
+
+```tsx
+// ✅ 好的做法：只把交互部分设为 Client Component
+function ProductPage({ product }) {
+  return (
+    <div>
+      <ProductInfo product={product} />  {/* Server Component */}
+      <AddToCartButton id={product.id} />  {/* Client Component */}
+    </div>
+  )
+}
+```
+
+### 3. 数据获取在 Server Component 中完成
+
+```tsx
+// app/products/[slug]/page.tsx
+export default async function ProductPage({ params }) {
+  const product = await getProduct(params.slug)  // 直接读文件/数据库
+  return <ProductDetail product={product} />
+}
+```
+
+## 总结
+
+Server Components 的核心价值在于：将数据获取和渲染逻辑移到服务端，最小化客户端 JavaScript，从根本上提升首屏性能。

@@ -1,0 +1,154 @@
+{
+  "common": {
+    "learnMore": "了解更多",
+    "contactUs": "联系我们",
+    "viewAll": "查看全部",
+    "backToList": "返回列表",
+    "readMore": "阅读全文",
+    "getQuote": "获取报价",
+    "bookDemo": "预约演示"
+  },
+  "nav": {
+    "home": "首页",
+    "products": "产品",
+    "solutions": "解决方案",
+    "blog": "博客",
+    "about": "关于我们",
+    "contact": "联系我们"
+  },
+  "home": {
+    "meta": {
+      "title": "TechCo - 企业数字化转型技术伙伴",
+      "description": "TechCo 提供智能数据平台、AI 助手、云安全等企业级产品，帮助 500+ 家企业实现数字化转型。"
+    },
+    "hero": {
+      "title": "释放企业数据的力量",
+      "subtitle": "智能数据平台 · AI 助手 · 云安全管家，帮助您的企业在数字化时代领先一步",
+      "primaryCta": "查看产品",
+      "secondaryCta": "联系我们"
+    },
+    "features": {
+      "title": "为什么选择 TechCo",
+      "items": [
+        { "title": "技术领先", "description": "持续投入研发，技术专利 50+，始终保持行业前沿" },
+        { "title": "深度行业理解", "description": "深耕制造、金融、零售等行业，提供专属解决方案" },
+        { "title": "安全可靠", "description": "ISO 27001 认证，等保 2.0 三级，数据安全有保障" },
+        { "title": "快速落地", "description": "标准化实施方法论，平均 8 周完成项目交付" }
+      ]
+    },
+    "products": {
+      "title": "核心产品"
+    },
+    "solutions": {
+      "title": "行业解决方案"
+    },
+    "stats": {
+      "title": "数字见证价值"
+    },
+    "blog": {
+      "title": "最新洞察"
+    },
+    "cta": {
+      "title": "准备好开始数字化转型了吗？",
+      "subtitle": "联系我们的解决方案顾问，获取专属方案",
+      "button": "立即咨询"
+    }
+  },
+  "products": {
+    "meta": {
+      "title": "产品中心",
+      "description": "TechCo 提供智能数据平台、AI 智能助手、云安全管家等企业级产品。"
+    },
+    "title": "产品中心",
+    "subtitle": "专为企业场景设计的数字化产品体系",
+    "filterAll": "全部",
+    "features": "核心功能",
+    "specs": "技术规格",
+    "relatedProducts": "相关产品"
+  },
+  "solutions": {
+    "meta": {
+      "title": "解决方案",
+      "description": "TechCo 针对制造、金融、零售等行业提供专属数字化解决方案。"
+    },
+    "title": "行业解决方案",
+    "subtitle": "深耕行业，提供可落地的数字化解决方案",
+    "relatedProducts": "推荐产品"
+  },
+  "blog": {
+    "meta": {
+      "title": "博客",
+      "description": "TechCo 博客：行业洞察、技术分享、产品动态。"
+    },
+    "title": "博客",
+    "subtitle": "行业洞察 · 技术分享 · 产品动态",
+    "readingTime": "{minutes} 分钟阅读",
+    "publishedAt": "发布于",
+    "categories": {
+      "all": "全部",
+      "tech": "技术",
+      "industry": "行业",
+      "product": "产品"
+    },
+    "featured": "精选",
+    "relatedPosts": "相关文章"
+  },
+  "about": {
+    "meta": {
+      "title": "关于我们",
+      "description": "TechCo 成立于 2018 年，是企业数字化转型领域的专业技术服务商。"
+    },
+    "title": "关于我们",
+    "mission": "使命",
+    "vision": "愿景",
+    "milestones": "发展历程",
+    "team": "核心团队",
+    "founded": "成立于"
+  },
+  "contact": {
+    "meta": {
+      "title": "联系我们",
+      "description": "联系 TechCo 获取专属数字化解决方案咨询。"
+    },
+    "title": "联系我们",
+    "subtitle": "填写下方表单，我们的顾问将在 1 个工作日内与您联系",
+    "info": {
+      "address": "上海市浦东新区张江高科技园区",
+      "phone": "400-689-7231",
+      "email": "hello@techco.com",
+      "hours": "周一至周五 9:00 - 18:00"
+    },
+    "form": {
+      "name": "姓名",
+      "namePlaceholder": "请输入您的姓名",
+      "company": "公司名称",
+      "companyPlaceholder": "请输入公司名称",
+      "email": "邮箱",
+      "emailPlaceholder": "请输入您的邮箱",
+      "phone": "电话（选填）",
+      "phonePlaceholder": "请输入联系电话",
+      "message": "需求描述",
+      "messagePlaceholder": "请简要描述您的需求...",
+      "submit": "提交",
+      "submitting": "提交中...",
+      "success": "提交成功！我们将在 1 个工作日内与您联系。",
+      "error": "提交失败，请稍后重试或直接发送邮件至 hello@techco.com"
+    }
+  },
+  "footer": {
+    "description": "帮助企业释放数据潜能，加速数字化转型。",
+    "sections": {
+      "products": "产品",
+      "solutions": "解决方案",
+      "company": "公司",
+      "contact": "联系方式"
+    },
+    "copyright": "© {year} TechCo. 保留所有权利。",
+    "icp": "沪 ICP 备 72310624 号"
+  },
+  "notFound": {
+    "title": "页面不存在",
+    "description": "您访问的页面不存在或已被移动。",
+    "backHome": "返回首页"
+  }
+}

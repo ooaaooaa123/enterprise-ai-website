@@ -1,0 +1,51 @@
+{
+  "founded": "2018",
+  "mission": {
+    "zh": "用技术的力量，帮助每一家企业释放数据的潜能",
+    "en": "Empowering every enterprise to unlock the potential of their data through technology"
+  },
+  "vision": {
+    "zh": "成为企业数字化转型最信赖的技术伙伴",
+    "en": "Become the most trusted technology partner for enterprise digital transformation"
+  },
+  "stats": [
+    { "value": "500+", "label": { "zh": "服务客户", "en": "Clients Served" } },
+    { "value": "20+", "label": { "zh": "覆盖城市", "en": "Cities Covered" } },
+    { "value": "6", "label": { "zh": "年行业经验", "en": "Years of Experience" } },
+    { "value": "99.9%", "label": { "zh": "服务 SLA", "en": "Service SLA" } }
+  ],
+  "milestones": [
+    { "year": "2018", "event": { "zh": "公司成立，专注企业数据服务", "en": "Company founded, focused on enterprise data services" } },
+    { "year": "2019", "event": { "zh": "智能数据平台 1.0 发布，首批客户上线", "en": "Smart Data Platform 1.0 launched, first clients onboarded" } },
+    { "year": "2021", "event": { "zh": "完成 B 轮融资，服务客户突破 100 家", "en": "Series B completed, 100+ clients served" } },
+    { "year": "2022", "event": { "zh": "AI 智能助手产品发布，布局大模型赛道", "en": "AI Assistant launched, entering the LLM market" } },
+    { "year": "2023", "event": { "zh": "服务客户突破 300 家，荣获年度最佳数字化服务商", "en": "300+ clients served, awarded Best Digital Service Provider of the Year" } },
+    { "year": "2024", "event": { "zh": "服务客户突破 500 家，全面进入规模化阶段", "en": "500+ clients, entering full-scale growth phase" } }
+  ],
+  "team": [
+    {
+      "name": "陈志远",
+      "role": { "zh": "创始人 & CEO", "en": "Founder & CEO" },
+      "bio": { "zh": "前阿里云技术总监，15 年企业数字化转型经验", "en": "Former Alibaba Cloud Technical Director with 15 years of enterprise digitization experience" },
+      "avatar": "/images/team/ceo.jpg"
+    },
+    {
+      "name": "林思敏",
+      "role": { "zh": "联合创始人 & CTO", "en": "Co-founder & CTO" },
+      "bio": { "zh": "清华大学计算机博士，深耕分布式系统与 AI 领域", "en": "PhD in Computer Science from Tsinghua University, expert in distributed systems and AI" },
+      "avatar": "/images/team/cto.jpg"
+    },
+    {
+      "name": "赵建国",
+      "role": { "zh": "VP of Sales", "en": "VP of Sales" },
+      "bio": { "zh": "10 年企业软件销售经验，服务过 200+ 大中型企业", "en": "10 years of enterprise software sales, served 200+ medium and large enterprises" },
+      "avatar": "/images/team/vp-sales.jpg"
+    },
+    {
+      "name": "吴晓雯",
+      "role": { "zh": "VP of Product", "en": "VP of Product" },
+      "bio": { "zh": "前腾讯云产品总监，专注企业级 SaaS 产品设计", "en": "Former Tencent Cloud Product Director, specializing in enterprise SaaS product design" },
+      "avatar": "/images/team/vp-product.jpg"
+    }
+  ]
+}
